@@ -391,7 +391,8 @@ export default function ExamPage() {
                   <Button variant="outline" onClick={() => setShowCreateDialog(false)}>Cancel</Button>
                   <Button onClick={handleCreatePlan} disabled={!newPlanName.trim() || !newPlanSubjects.trim()}>Create</Button>
                 </div>
-              </DialogContent            </Dialog>
+              </DialogContent>
+            </Dialog>
           </div>
         </div>
 
@@ -533,7 +534,8 @@ export default function ExamPage() {
                 ))}
               </div>
             )}
-          </CardContent        </Card>
+          </CardContent>
+        </Card>
 
         {/* Quick Timer */}
         {!activeTimer && plans.length > 0 && (
